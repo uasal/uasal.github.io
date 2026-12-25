@@ -236,6 +236,15 @@ Proposes 27 known giant exoplanets as a first reflected-light target list for th
 Pairs a nonlinear thermal model of a spacecraft's optical compartment with model predictive control, and finds it holds temperature better than a standard PID controller.
 </details>
 
+
+## [Low Thrust Electric Propulsion Mission Concepts For a 3-Meter Class Space Telescope](https://arxiv.org/abs/2606.26282)
+**Yael M. Brynjegard-Bialik**, Mohamed Nassif, Drew Latta, Neel Kunjur, Nicholas Rahaim, Paul DeTrempe, Abhi Tripathi, Isaac Saedi-Marghmaleki, Dillon O'Reilly, Justin Hom, Patrick Ingraham, Jeffrey Kingsley, Buell T. Jannuzi, S. Pete Worden, Ewan S. Douglas
+ 
+*AIAA ASCEND 2026* · [arXiv:2606.26282](https://arxiv.org/abs/2606.26282) · [doi:10.2514/6.2026-3102](https://doi.org/10.2514/6.2026-3102)
+<details>
+Weighs a lunar resonant orbit against a Sun-Earth L2 halo orbit for a low-thrust 3-meter telescope, considering transfer trajectories, radiation exposure, and exoplanet science return.
+</details>
+
 ## [Cascade adaptive optics with a second stage based on a Zernike wavefront sensor for exoplanet observations II. Validation in broadband light on the ESO/GHOST testbed](https://arxiv.org/abs/2606.26895)
 **A. Rahim**, Mamadou N'Diaye, A. Vigan, M. Kasper, J. Nousiainen, B. Engler, et al.
 
@@ -252,3 +261,6 @@ See also our [AAS247 wrap up](https://uasal.github.io/conferences/AAS247/).
 **Ewan S. Douglas**, A. K. Jha
 
 *US Patent 12,541,090*
+
+
+_GenAI Disclosure: Claude Opus 5.6 was used to aid compilation of this post._
