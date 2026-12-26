@@ -6,3 +6,15 @@
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
+
+// Blog posts don't use the right-hand TOC sidebar, so release the space reserved
+// for it and cap the text column near typical reading sites (e.g. Substack ~728px).
+.wide-post .page {
+  @include breakpoint($large) {
+    padding-right: 0;
+  }
+
+  .page__inner-wrap {
+    max-width: 740px;
+  }
+}

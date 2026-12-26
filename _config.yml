@@ -275,6 +275,7 @@ defaults:
       type: posts
     values:
       layout: single
+      classes: wide-post # widens the text column; see assets/css/main.scss
       author_profile: true
       read_time: true
       comments: # true
